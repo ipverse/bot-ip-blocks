@@ -16,7 +16,7 @@
 | [DuckDuckBot](https://duckduckgo.com) | 484 | 0 | 2026-11-04 |
 | [GPTBot](https://openai.com) | 15 | 0 | 2026-09-22 |
 | [Google (special)](https://www.google.com) | 15 | 21 | 2026-09-01 |
-| [Google (user-triggered)](https://www.google.com) | 145 | 175 | 2026-11-23 |
+| [Google (user-triggered)](https://www.google.com) | 144 | 174 | 2026-12-03 |
 | [Google-Agent](https://www.google.com) | 5 | 1 | 2026-11-23 |
 | [Googlebot](https://www.google.com) | 37 | 22 | 2026-09-01 |
 | [Kagibot](https://kagi.com) | 4 | 0 | 2026-04-12 |
@@ -29,7 +29,7 @@
 | [SE Ranking](https://seranking.com) | 29 | 0 | 2026-08-21 |
 | [SERankingBacklinksBot](https://seranking.com) | 71 | 48 | 2026-08-21 |
 | [Yandex](https://yandex.com) | 14 | 1 | 2026-08-25 |
-| **Total** | **4519** | **271** | |
+| **Total** | **4518** | **270** | |
 
 ## Monitoring
 
