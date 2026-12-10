@@ -11,7 +11,7 @@
 | [Applebot](https://www.apple.com) | 12 | 0 | 2026-09-15 |
 | [Bingbot](https://www.bing.com) | 29 | 0 | 2026-11-05 |
 | [ChatGPT-User](https://openai.com) | 339 | 0 | 2026-12-04 |
-| [ClaudeBot](https://www.anthropic.com) | 14 | 0 | 2026-10-21 |
+| [ClaudeBot](https://www.anthropic.com) | 15 | 0 | 2026-12-10 |
 | [Common Crawl](https://commoncrawl.org) | 4 | 1 | 2026-08-24 |
 | [DuckDuckBot](https://duckduckgo.com) | 484 | 0 | 2026-11-04 |
 | [GPTBot](https://openai.com) | 15 | 0 | 2026-09-22 |
@@ -29,7 +29,7 @@
 | [SE Ranking](https://seranking.com) | 29 | 0 | 2026-08-21 |
 | [SERankingBacklinksBot](https://seranking.com) | 71 | 48 | 2026-08-21 |
 | [Yandex](https://yandex.com) | 14 | 1 | 2026-08-25 |
-| **Total** | **4517** | **270** | |
+| **Total** | **4518** | **270** | |
 
 ## Monitoring
 
