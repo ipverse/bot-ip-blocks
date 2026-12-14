@@ -4500,7 +4500,7 @@
       "description": "Google user-triggered fetchers (Site Verifier, NotebookLM, Apps Script, etc.)",
       "website": "https://www.google.com",
       "source_url": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json",
-      "last_changed_at": "2026-12-03T18:35:42Z",
+      "last_changed_at": "2026-12-14T18:35:41Z",
       "user_agent_patterns": [
         "*Google-Site-Verification*",
         "*GoogleProducer*",
@@ -4690,6 +4690,7 @@
         "136.124.136.0/26",
         "136.124.136.64/27",
         "136.124.138.0/25",
+        "136.124.138.128/26",
         "136.124.142.0/25",
         "136.124.142.128/27",
         "136.124.143.0/26",
@@ -4889,8 +4890,8 @@
         "2600:1900:0:410::/63",
         "2600:1900:0:412::/64",
         "2600:1900:0:430::/63",
-        "2600:1900:0:440::/63",
-        "2600:1900:0:442::/64"
+        "2600:1900:0:440::/62",
+        "2600:1900:0:444::/64"
       ]
     },
     "Google-Agent": {
